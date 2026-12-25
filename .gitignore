@@ -1,0 +1,16 @@
+/Cathode.apks
+/rebuilt/
+
+# Keep only the patched sources from the decompiled output
+/decompiled/apks/
+/decompiled/ANALYSIS.md
+/decompiled/apktool/*
+!/decompiled/apktool/smali/
+/decompiled/apktool/smali/*
+!/decompiled/apktool/smali/e71.smali
+/decompiled/jadx/*
+!/decompiled/jadx/sources/
+/decompiled/jadx/sources/*
+!/decompiled/jadx/sources/defpackage/
+/decompiled/jadx/sources/defpackage/*
+!/decompiled/jadx/sources/defpackage/e71.java
